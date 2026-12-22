@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohamed Elsayed — Data Analyst</title>
+<meta name="description" content="Data analyst in Cairo: SQL Server, Power BI, Python and Excel. Eight years of football data quality at Hudl.">
+<style>
+  :root{
+    --ink:#101418;
+    --muted:#5b6673;
+    --line:#e4e8ee;
+    --accent:#1f6feb;
+    --bg:#ffffff;
+    --soft:#f7f9fc;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.55;-webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:880px;margin:0 auto;padding:56px 24px 80px}
+  header{border-bottom:1px solid var(--line);padding-bottom:28px;margin-bottom:40px}
+  h1{font-size:38px;line-height:1.1;margin:0 0 6px;letter-spacing:-.02em}
+  .role{color:var(--muted);font-size:17px;margin:0 0 16px}
+  .intro{font-size:16.5px;max-width:60ch;margin:0 0 22px}
+  .links{display:flex;flex-wrap:wrap;gap:10px}
+  .links a{
+    display:inline-block;padding:8px 14px;border:1px solid var(--line);border-radius:8px;
+    color:var(--ink);text-decoration:none;font-size:14px;background:var(--soft);
+  }
+  .links a:hover{border-color:var(--accent);color:var(--accent)}
+  h2{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 18px;font-weight:600}
+  .project{
+    display:grid;grid-template-columns:280px 1fr;gap:24px;align-items:start;
+    padding:24px 0;border-bottom:1px solid var(--line);
+  }
+  .project:last-of-type{border-bottom:none}
+  .shot{
+    width:100%;aspect-ratio:16/10;object-fit:cover;border:1px solid var(--line);
+    border-radius:10px;background:var(--soft);display:block;
+  }
+  .project h3{font-size:19px;margin:0 0 4px;letter-spacing:-.01em}
+  .stack{color:var(--muted);font-size:13.5px;margin:0 0 12px}
+  .q{margin:0 0 8px}
+  .q b{font-weight:600}
+  .result{
+    margin:0 0 14px;padding:12px 14px;background:var(--soft);
+    border-left:3px solid var(--accent);border-radius:0 8px 8px 0;font-size:15px;
+  }
+  .project a.repo{font-size:14px;color:var(--accent);text-decoration:none}
+  .project a.repo:hover{text-decoration:underline}
+  footer{margin-top:48px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+  footer a{color:var(--accent);text-decoration:none}
+  @media (max-width:700px){
+    .wrap{padding:36px 18px 60px}
+    h1{font-size:30px}
+    .project{grid-template-columns:1fr;gap:14px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>Mohamed Elsayed</h1>
+    <p class="role">Data Analyst · Cairo, Egypt</p>
+    <p class="intro">Eight years checking whether football data is right before anyone uses it. Now I build the pipelines, models and dashboards that make data usable: SQL Server, Power BI, Python and Excel.</p>
+    <nav class="links">
+      <a href="Mohamed-Elsayed-CV.pdf">Download CV</a>
+      <a href="https://www.linkedin.com/in/mohamed-elsayed-b4923b239">LinkedIn</a>
+      <a href="https://github.com/MohamedElsayed-data">GitHub</a>
+      <a href="mailto:elsayedarqamfc@gmail.com">Email</a>
+    </nav>
+  </header>
+
+  <h2>Projects</h2>
+
+  <section class="project">
+    <img class="shot" src="images/hotel-dashboard.png" alt="Hotel cancellation dashboard">
+    <div>
+      <h3>Hotel Booking Cancellation Analysis</h3>
+      <p class="stack">Excel · Power Pivot · DAX · Power Query</p>
+      <p class="q"><b>Question:</b> where do hotel cancellations actually concentrate?</p>
+      <p class="result">37.0% of 119,388 bookings were cancelled. Groups cancel at 61.1% against 15.3% for direct bookings, and the rate climbs from 18.6% within 30 days to 67.7% beyond a year.</p>
+      <a class="repo" href="https://github.com/MohamedElsayed-data/hotel-booking-cancellations-excel">View repository →</a>
+    </div>
+  </section>
+
+  <section class="project">
+    <img class="shot" src="images/dwh-star-schema.jpeg" alt="Star schema diagram">
+    <div>
+      <h3>Sales Data Warehouse &amp; Profitability Analysis</h3>
+      <p class="stack">SQL Server · SSIS · T-SQL</p>
+      <p class="q"><b>Question:</b> which product categories make money, and why does one of them lose it?</p>
+      <p class="result">Furniture earns a 2.49% margin against 17.40% for Technology, and a 17,725 loss in Tables is linked to discounting. Built as a star schema with an SSIS load and a transactional stored procedure that reconciles totals before commit.</p>
+      <a class="repo" href="https://github.com/MohamedElsayed-data/sales-data-warehouse">View repository →</a>
+    </div>
+  </section>
+
+  <section class="project">
+    <img class="shot" src="images/chinook-sales.png" alt="Chinook sales overview dashboard">
+    <div>
+      <h3>Chinook Music Store Dashboard</h3>
+      <p class="stack">Power BI · DAX · Power Query</p>
+      <p class="q"><b>Question:</b> what sells, and where are the customers?</p>
+      <p class="result">A three-page report with a date table and drill-through. Rock is 35% of all sales, and the top five countries are 59%.</p>
+      <a class="repo" href="https://github.com/MohamedElsayed-data/chinook-powerbi-dashboard">View repository →</a>
+    </div>
+  </section>
+
+  <section class="project">
+    <img class="shot" src="images/hr-salary.jpeg" alt="Average salary by department chart">
+    <div>
+      <h3>Human Resources Analysis</h3>
+      <p class="stack">Python · pandas · matplotlib</p>
+      <p class="q"><b>Question:</b> do pay, performance and tenure actually differ across the company?</p>
+      <p class="result">Cleaned five tables covering 600 employees and 7,200 monthly records, then found departments within 0.14 points of each other on performance and a 2% spread in average pay.</p>
+      <a class="repo" href="https://github.com/MohamedElsayed-data/Human-Resources-Project">View repository →</a>
+    </div>
+  </section>
+
+  <footer>
+    Cairo, Egypt · <a href="mailto:elsayedarqamfc@gmail.com">elsayedarqamfc@gmail.com</a> · +20 114 734 3334
+  </footer>
+
+</div>
+</body>
+</html>
